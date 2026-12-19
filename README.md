@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hallo, ich bin Yasser 👋
 
-<!--
-**bahri-Kreation/bahri-Kreation** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Fachinformatiker für Systemintegration** · Duisburg, NRW · offen für neue Projekte
 
-Here are some ideas to get you started:
+Ich verbinde klassische Systemintegration mit Künstlicher Intelligenz: Ich sorge dafür, dass IT-Infrastruktur zuverlässig läuft, und nutze KI wie Claude, um schneller zu arbeiten und Abläufe zu automatisieren.
+Nebenbei baue ich kleine Web-Apps, die mir und anderen den Arbeitsalltag erleichtern.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Schwerpunkte
+
+- **Systemintegration:** Server, Netzwerk und Clients planen, einrichten und betreuen
+- **Künstliche Intelligenz:** KI-Assistenten wie **Claude** produktiv im IT-Alltag einsetzen, z. B. für Skripte, Dokumentation und Fehleranalyse
+- **Automatisierung:** wiederkehrende Aufgaben mit Skripten und KI-Unterstützung vereinfachen
+- **Web-Apps:** HTML, CSS, JavaScript (Progressive Web Apps)
+
+### 🚀 Projekte
+
+| Projekt | Beschreibung | Technik |
+|---|---|---|
+| [**Schichtbuch**](https://github.com/bahri-Kreation/Schichtbuch) | Offline-fähige Zeiterfassung für Schichtarbeit (Früh/Spät/Nacht, Urlaub, Krank) mit Monats-/Jahresübersicht, Über-/Minusstunden und PDF-Stundenzettel | HTML, CSS, JavaScript, PWA |
+
+### 📈 Aktuell
+
+- 🔭 Ich arbeite an: Schichtbuch
+- 🌱 Ich lerne gerade: KI-gestützte Automatisierung mit Claude
